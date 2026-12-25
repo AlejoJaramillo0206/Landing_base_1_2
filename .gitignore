@@ -1,0 +1,11 @@
+# Credenciales (se usarán en los planes con base de datos y pagos)
+inc/config.php
+.env
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Paquetes
+*.zip
